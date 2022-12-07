@@ -1,0 +1,12 @@
+[project]
+name = "nightlyledger"
+version = "0.1.0"
+description = "A night-time ledger of freelance sprints and energy checks."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = ["Nightly Runner <runner@example.com>"]
+license = { text = "MIT" }
+
+[project.scripts]
+nightlylog = "nightlyledger.cli:main"
+weekly-report = "scripts.weekly_report:run_report"
